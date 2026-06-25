@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+export/*.v
+export/*.il
+eval/cycles.csv
+.venv/
+build/

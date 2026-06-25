@@ -1,0 +1,4 @@
+amaranth==0.5.8
+amaranth-yosys==0.50.0.0.post124
+wasmtime==45.0.0
+pytest>=8
